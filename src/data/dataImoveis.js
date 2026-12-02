@@ -70,6 +70,7 @@ import ffL133 from "../assets/images/L133.jpg";
 import ffL134 from "../assets/images/L134.png";
 import ffL135 from "../assets/images/L135.jpg";
 import ffL137 from "../assets/images/L137.png";
+import ffL138 from "../assets/images/L138.jpg";
 import ffV003 from "../assets/images/V003.jpeg";
 import ffV006 from "../assets/images/V006.jpg";
 import ffV021 from "../assets/images/V021.jpg";
@@ -145,6 +146,8 @@ import ffV190 from "../assets/images/V190.png";
 import ffV191 from "../assets/images/V191.jpg";
 import ffV192 from "../assets/images/V192.jpg";
 import ffV193 from "../assets/images/V193.jpg";
+import ffV193a from "../assets/images/V193a.jpg";
+import ffV193b from "../assets/images/V193b.png";
 import ffV194 from "../assets/images/V194.jpg";
 import ffV195 from "../assets/images/V195.jfif";
 import ffV196 from "../assets/images/V196.jpg";
@@ -1457,6 +1460,72 @@ const imoveisDisp = [
   },
   {
     fotos: importAll(
+      require.context("../assets/images/V193", true, /\.(png|jpe?g|svg|jfif)$/),
+    ),
+    fotoCapa: ffV193,
+    cod: "V193",
+    contrato: contractType[contractTypeParamKey.buy],
+    tipoImovel: propertyType.land,
+    ruaNum: "-",
+    bairro: "Centro",
+    cidade: city.barao_cocais,
+    Estado: "Minas Gerais - MG",
+    quartos: 0,
+    banheiros: 0,
+    vagas: 0,
+    valor: "R$ 541.575,00",
+    areaTotal: "633 m²",
+    areaConstruida: "102 m²",
+    titulo: "Vende-se terreno no bairro Centro (Barão de Cocais/MG)",
+    descricao:
+      "Terreno com área de 531,00 m², avaliado em R$ 398.250,00, e benfeitorias com área de 102,12 m², avaliadas em R$ 143.325,00, totalizando o valor de R$ 541.575,00.",
+  },
+  {
+    fotos: importAll(
+      require.context("../assets/images/V193a", true, /\.(png|jpe?g|svg|jfif)$/),
+    ),
+    fotoCapa: ffV193a,
+    cod: "V193a",
+    contrato: contractType[contractTypeParamKey.buy],
+    tipoImovel: propertyType.land,
+    ruaNum: "-",
+    bairro: "Centro",
+    cidade: city.barao_cocais,
+    Estado: "Minas Gerais - MG",
+    quartos: 0,
+    banheiros: 0,
+    vagas: 0,
+    valor: "R$ 1.784.020,00",
+    areaTotal: "1.696 m²",
+    areaConstruida: "113 m²",
+    titulo: "Vende-se terreno no bairro Centro (Barão de Cocais/MG)",
+    descricao:
+      "Terreno com área de 1.696,00 m², avaliado em R$ 1.272.000,00, benfeitorias com área de 113,00 m², avaliadas em R$ 158.590,00, e galpão com área de 575,00 m², avaliado em R$ 353.430,00, totalizando o valor de R$ 1.784.020,00.",
+  },
+  {
+    fotos: importAll(
+      require.context("../assets/images/V193b", true, /\.(png|jpe?g|svg|jfif)$/),
+    ),
+    fotoCapa: ffV193b,
+    cod: "V193b",
+    contrato: contractType[contractTypeParamKey.buy],
+    tipoImovel: propertyType.land,
+    ruaNum: "-",
+    bairro: "Centro",
+    cidade: city.barao_cocais,
+    Estado: "Minas Gerais - MG",
+    quartos: 0,
+    banheiros: 0,
+    vagas: 0,
+    valor: "R$ 890.090,00",
+    areaTotal: "1.187 m²",
+    areaConstruida: "- m²",
+    titulo: "Vende-se terreno no bairro Centro (Barão de Cocais/MG)",
+    descricao:
+      "Terreno com área de 1.187,00 m², avaliado em R$ 890.090,00.",
+  },
+  {
+    fotos: importAll(
       require.context("../assets/images/V194", true, /\.(png|jpe?g|svg|jfif)$/),
     ),
     fotoCapa: ffV194,
@@ -1694,7 +1763,7 @@ const imoveisDisp = [
     descricao:
       "Casa em lote de 580 m², com 80 m² de área construída, composta por 03 quartos, 02 banheiros, sala, copa, cozinha, área de serviço, quintal, terraço e garagem para 02 carros. Valor: R$ 395 mil.",
   },
-    {
+  {
     fotos: importAll(
       require.context("../assets/images/V208", true, /\.(png|jpe?g|svg|jfif)$/),
     ),
@@ -1716,7 +1785,7 @@ const imoveisDisp = [
     descricao:
       "Imóvel com lote de 220 m² e casa (sem laje) com 153 m² de área construída. Possui 02 quartos, sendo 1 suíte, 01 banheiro social, sala, copa, cozinha, área de serviço, quintal e garagem para 01 carro.",
   },
-   {
+  {
     fotos: importAll(
       require.context("../assets/images/V209", true, /\.(png|jpe?g|svg|jfif)$/),
     ),
@@ -1820,12 +1889,12 @@ const imoveisDisp = [
     quartos: 3,
     banheiros: 3,
     vagas: 5,
-    valor: "R$ 6.000,00",
+    valor: "R$ 7.500,00",
     areaTotal: "- m²",
     areaConstruida: "- m²",
     titulo: "Aluga-se casa de alto padrão em Catas Altas - Bairro Santa Quitéria",
     descricao:
-      "Imóvel com garagem para 5 carros, ponto comercial, sala, copa, cozinha, 3 quartos, sendo 2 suítes, closet e varanda. Conta ainda com espaço gourmet, sauna e piscina com hidromassagem, além de vista definitiva para a serra. Área do terreno de 400 m², área construída da casa de 290 m² e área construída do ponto comercial de 56 m². Valor do aluguel: R$ 6.000,00.",
+      "Imóvel com garagem para 5 carros, ponto comercial, sala, copa, cozinha, 3 quartos, sendo 2 suítes, closet e varanda. Conta ainda com espaço gourmet, sauna e piscina com hidromassagem, além de vista definitiva para a serra. Área do terreno de 400 m², área construída da casa de 290 m² e área construída do ponto comercial de 56 m². Valor do aluguel: R$ 7.500,00."
   },
   // {
   //   fotos: importAll(require.context("../assets/images/L093", true, /\.(png|jpe?g|svg)$/)),
@@ -1971,28 +2040,28 @@ const imoveisDisp = [
   //   titulo: "Aluguel de ponto comercial no bairro Santa Mônica",
   //   descricao: "Sala ampla com 01 banheiro, portão manual .",
   // },
-  {
-    fotos: importAll(
-      require.context("../assets/images/L086", true, /\.(png|jpe?g|svg|jfif)$/),
-    ),
-    fotoCapa: ffL086,
-    cod: "L086",
-    contrato: contractType[contractTypeParamKey.rent],
-    tipoImovel: propertyType.commercial_property,
-    ruaNum: "Rua Maria Carolina, 164",
-    bairro: "Centro",
-    cidade: city.santa_barbara,
-    Estado: "Minas Gerais",
-    quartos: 0,
-    banheiros: 1,
-    vagas: 0,
-    valor: "R$ 2.700,00",
-    areaTotal: "- m²",
-    areaConstruida: "70 m²",
-    titulo: "Aluguel de ponto comercial no centro",
-    descricao:
-      "Imóvel comercial com recepção, área de depósito e 01 banheiro social, situado em área central de alta movimentação. Ideal para lojas e escritórios em geral. Valor: R$2.700,00.",
-  },
+  // {
+  //   fotos: importAll(
+  //     require.context("../assets/images/L086", true, /\.(png|jpe?g|svg|jfif)$/),
+  //   ),
+  //   fotoCapa: ffL086,
+  //   cod: "L086",
+  //   contrato: contractType[contractTypeParamKey.rent],
+  //   tipoImovel: propertyType.commercial_property,
+  //   ruaNum: "Rua Maria Carolina, 164",
+  //   bairro: "Centro",
+  //   cidade: city.santa_barbara,
+  //   Estado: "Minas Gerais",
+  //   quartos: 0,
+  //   banheiros: 1,
+  //   vagas: 0,
+  //   valor: "R$ 2.700,00",
+  //   areaTotal: "- m²",
+  //   areaConstruida: "70 m²",
+  //   titulo: "Aluguel de ponto comercial no centro",
+  //   descricao:
+  //     "Imóvel comercial com recepção, área de depósito e 01 banheiro social, situado em área central de alta movimentação. Ideal para lojas e escritórios em geral. Valor: R$2.700,00.",
+  // },
   // {
   //   fotos: importAll(
   //     require.context("../assets/images/L095", true, /\.(png|jpe?g|svg|jfif)$/)
@@ -2639,7 +2708,7 @@ const imoveisDisp = [
     descricao:
       "Ao lado do Posto Petronas (Pacheca). Área de 24.000 m². Com viabilidade para comércio, indústria, galpão e logística. Valor: R$25.000,00.",
   },
-    {
+  {
     fotos: importAll(
       require.context("../assets/images/L135", true, /\.(png|jpe?g|svg|jfif)$/),
     ),
@@ -2661,7 +2730,7 @@ const imoveisDisp = [
     descricao:
       "Apartamento com área de 50 m², composto por 2 quartos, 1 banheiro, sala, cozinha e 1 vaga de garagem coberta. O condomínio oferece área comum com piscina e espaço gourmet. Valor do aluguel: R$ 1.500,00, com água e condomínio inclusos. Valor sujeito a alteração em caso de locação para empresa.",
   },
-      {
+  {
     fotos: importAll(
       require.context("../assets/images/L137", true, /\.(png|jpe?g|svg|jfif)$/),
     ),
@@ -2682,6 +2751,28 @@ const imoveisDisp = [
     titulo: "Aluga-se apartamento no bairro Praia",
     descricao:
       "Apartamento no 4º andar – Ap 401 / Bloco 01, composto por 3 quartos, 1 banheiro, 1 vaga de garagem coberta, sala e cozinha. O condomínio conta com área comum com piscina e espaço gourmet. Valor da locação: R$ 2.250,00, com IPTU, água e condomínio inclusos. Valores sujeitos a alteração para locação de empresas.",
+  },
+  {
+    fotos: importAll(
+      require.context("../assets/images/L138", true, /\.(png|jpe?g|svg|jfif)$/),
+    ),
+    fotoCapa: ffL138,
+    cod: "L138",
+    contrato: contractType[contractTypeParamKey.rent],
+    tipoImovel: propertyType.land,
+    ruaNum: "-",
+    bairro: "Trevo",
+    cidade: city.santa_barbara,
+    Estado: "Minas Gerais",
+    quartos: 0,
+    banheiros: 0,
+    vagas: 0,
+    valor: "R$ 3.000,00",
+    areaTotal: "2.000 m²",
+    areaConstruida: "- m²",
+    titulo: "Aluga-se área comercial",
+    descricao:
+      "Terreno localizado ao lado do Posto Ale, próximo ao trevo de Santa Bárbara, com áreas disponíveis de 2.000 m² a 5.000 m² e viabilidade para instalação de garagens e estabelecimentos comerciais. Valores de locação: R$ 3.000,00 para área de 2.000 m², R$ 4.000,00 para área de 3.000 m² e R$ 5.000,00 para área de 5.000 m².",
   },
   //   {
   //   fotos: importAll(

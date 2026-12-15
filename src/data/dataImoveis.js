@@ -71,6 +71,7 @@ import ffL134 from "../assets/images/L134.png";
 import ffL135 from "../assets/images/L135.jpg";
 import ffL137 from "../assets/images/L137.png";
 import ffL138 from "../assets/images/L138.jpg";
+import ffL139 from "../assets/images/L139.jpg";
 import ffV003 from "../assets/images/V003.jpeg";
 import ffV006 from "../assets/images/V006.jpg";
 import ffV021 from "../assets/images/V021.jpg";
@@ -2773,6 +2774,28 @@ const imoveisDisp = [
     titulo: "Aluga-se área comercial",
     descricao:
       "Terreno localizado ao lado do Posto Ale, próximo ao trevo de Santa Bárbara, com áreas disponíveis de 2.000 m² a 5.000 m² e viabilidade para instalação de garagens e estabelecimentos comerciais. Valores de locação: R$ 3.000,00 para área de 2.000 m², R$ 4.000,00 para área de 3.000 m² e R$ 5.000,00 para área de 5.000 m².",
+  },
+    {
+    fotos: importAll(
+      require.context("../assets/images/L139", true, /\.(png|jpe?g|svg|jfif)$/),
+    ),
+    fotoCapa: ffL139,
+    cod: "L139",
+    contrato: contractType[contractTypeParamKey.rent],
+    tipoImovel: propertyType.house,
+    ruaNum: "Boa Esperança, 288",
+    bairro: "Tenente Carlos",
+    cidade: city.santa_barbara,
+    Estado: "Minas Gerais",
+    quartos: 3,
+    banheiros: 1,
+    vagas: 2,
+    valor: "R$ 2.000,00",
+    areaTotal: "- m²",
+    areaConstruida: "- m²",
+    titulo: "Aluga-se casa no bairro Tenente Carlos",
+    descricao:
+      "Imóvel composto por 03 quartos, 01 banheiro, 01 sala, copa, cozinha, área de serviço coberta, quintal e garagem para 02 carros com portão manual.",
   },
   //   {
   //   fotos: importAll(

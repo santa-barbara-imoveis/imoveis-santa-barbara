@@ -7,7 +7,7 @@ import vagas from "./assets/carros.png";
 import quartos from "./assets/quarto.png";
 import fotoFrente4 from "./assets/L127_3.jpg";
 import fotoFrente5 from "./assets/L048_4.jpg";
-import fotoFrente6 from "./assets/L129.jpg";
+import fotoFrente6 from "./assets/L139.jpg";
 import setaE from "./assets/seta-esquerda.png";
 import setaD from "./assets//seta-direita.png";
 
@@ -20,16 +20,16 @@ function HighlightsRent() {
       <div className="opcaoImoveis">
         <div className="boxImovel">
           <div className="imFotoMainR">
-            <Link to={`imovel/L129`} className="linkImage">
+            <Link to={`imovel/L139`} className="linkImage">
               <img className="imFoto2" src={fotoFrente6} />
             </Link>
             <div className="boxPreco">
               <div className="tipoContrato">Locação - Residencial</div>
-              <div className="precoImovel">R$ 2.500,00</div>
+              <div className="precoImovel">R$ 2.000,00</div>
             </div>
           </div>
-          <div className="imBairroCidade">Ipanema - Santa Bárbara</div>
-          <div className="imId">Código: L129</div>
+          <div className="imBairroCidade">Tentente Carlos - Santa Bárbara</div>
+          <div className="imId">Código: L139</div>
           <div className="imAmenities">
             <div className="iconsAmenities">
               <img className="icon" src={area} />

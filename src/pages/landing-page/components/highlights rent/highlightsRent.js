@@ -6,7 +6,7 @@ import area from "./assets/area.png";
 import vagas from "./assets/carros.png";
 import quartos from "./assets/quarto.png";
 import fotoFrente4 from "./assets/L127_3.jpg";
-import fotoFrente5 from "./assets/L048_4.jpg";
+import fotoFrente5 from "./assets/L140.jpeg";
 import fotoFrente6 from "./assets/L139.jpg";
 import setaE from "./assets/seta-esquerda.png";
 import setaD from "./assets//seta-direita.png";
@@ -45,16 +45,16 @@ function HighlightsRent() {
 
         <div className="boxImovel">
           <div className="imFotoMainR">
-            <Link to={`imovel/L048_4`} className="linkImage">
+            <Link to={`imovel/L140`} className="linkImage">
               <img className="imFoto2" src={fotoFrente5} />
             </Link>
             <div className="boxPreco">
-              <div className="tipoContrato">Locação - Comercial</div>
-              <div className="precoImovel">R$ 2.000,00</div>
+              <div className="tipoContrato">Locação - Residencial</div>
+              <div className="precoImovel">R$ 1.800,00</div>
             </div>
           </div>
-          <div className="imBairroCidade">Centro - Santa Bárbara</div>
-          <div className="imId">Código: L048_4</div>
+          <div className="imBairroCidade">Santa Mônica - Santa Bárbara</div>
+          <div className="imId">Código: L140</div>
           <div className="imAmenities">
             <div className="iconsAmenities">
               <img className="icon" src={area} />
@@ -62,8 +62,8 @@ function HighlightsRent() {
               <img className="icon" src={banho} />
               1
               <img className="icon" src={vagas} />
-              -
-              <img className="icon" src={quartos} />-
+              1
+              <img className="icon" src={quartos} />2
             </div>
           </div>
         </div>

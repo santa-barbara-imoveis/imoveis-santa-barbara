@@ -72,6 +72,7 @@ import ffL135 from "../assets/images/L135.jpg";
 import ffL137 from "../assets/images/L137.png";
 import ffL138 from "../assets/images/L138.jpg";
 import ffL139 from "../assets/images/L139.jpg";
+import ffL140 from "../assets/images/L140.jpeg";
 import ffV003 from "../assets/images/V003.jpeg";
 import ffV006 from "../assets/images/V006.jpg";
 import ffV021 from "../assets/images/V021.jpg";
@@ -163,6 +164,7 @@ import ffV205 from "../assets/images/V205.jpg";
 import ffV206 from "../assets/images/V206.jpg";
 import ffV208 from "../assets/images/V208.png";
 import ffV209 from "../assets/images/V209.jpg";
+import ffV210 from "../assets/images/V210.jpg";
 import { amenitiesQuantity } from "../dicts/amenities-quantity";
 import { city } from "../dicts/cities";
 import { contractType, contractTypeParamKey } from "../dicts/contract-type";
@@ -1808,6 +1810,28 @@ const imoveisDisp = [
     descricao:
       "Apartamento térreo, sala, copa, cozinha, 2 quartos, um banheiro social, área de serviço, com bancada de granito.",
   },
+    {
+    fotos: importAll(
+      require.context("../assets/images/V210", true, /\.(png|jpe?g|svg|jfif)$/),
+    ),
+    fotoCapa: ffV210,
+    cod: "V210",
+    contrato: contractType[contractTypeParamKey.buy],
+    tipoImovel: propertyType.house,
+    ruaNum: "-",
+    bairro: "Monte Carlo",
+    cidade: city.santa_barbara,
+    Estado: "Minas Gerais - MG",
+    quartos: 1,
+    banheiros: 1,
+    vagas: 1,
+    valor: "R$ 250.000,00",
+    areaTotal: "360 m²",
+    areaConstruida: "39 m²",
+    titulo: "Vende-se casa - bairro Monte Carlo - Santa Bárbara",
+    descricao:
+      "Imóvel composto por cozinha, banheiro e 01 quarto, com área total do lote de 360 m² e área construída de 39 m². Aceita financiamento.",
+  },
   {
     fotos: importAll(
       require.context("../assets/images/L010", true, /\.(png|jpe?g|svg)$/),
@@ -1830,29 +1854,29 @@ const imoveisDisp = [
     descricao:
       "Localizado em área central de altíssima movimentação; ideal para loja, escritório, consultório e salão de beleza.",
   },
-  {
-    fotos: importAll(
-      require.context("../assets/images/L048_4", true, /\.(png|jpe?g|svg)$/),
-    ),
-    fotoCapa: ffL048_4,
-    cod: "L048_4",
-    contrato: contractType[contractTypeParamKey.rent],
-    tipoImovel: propertyType.commercial_property,
-    ruaNum: "Rua João Mota, 339",
-    bairro: "Centro",
-    cidade: city.santa_barbara,
-    Estado: "Minas Gerais",
-    quartos: amenitiesQuantity.zero,
-    banheiros: amenitiesQuantity.one,
-    vagas: amenitiesQuantity.zero,
-    valor: "R$ 2.000,00",
-    areaTotal: "25 m²",
-    areaConstruida: "- m²",
-    titulo:
-      "Aluguel de ponto comercial na rua João Mota (Em frente a Caixa Econômica)",
-    descricao:
-      "01 Sala comercial com 01 banheiro (25m²), localizado em área central de altíssima movimentação, 1º andar, fachada.",
-  },
+  // {
+  //   fotos: importAll(
+  //     require.context("../assets/images/L048_4", true, /\.(png|jpe?g|svg)$/),
+  //   ),
+  //   fotoCapa: ffL048_4,
+  //   cod: "L048_4",
+  //   contrato: contractType[contractTypeParamKey.rent],
+  //   tipoImovel: propertyType.commercial_property,
+  //   ruaNum: "Rua João Mota, 339",
+  //   bairro: "Centro",
+  //   cidade: city.santa_barbara,
+  //   Estado: "Minas Gerais",
+  //   quartos: amenitiesQuantity.zero,
+  //   banheiros: amenitiesQuantity.one,
+  //   vagas: amenitiesQuantity.zero,
+  //   valor: "R$ 2.000,00",
+  //   areaTotal: "25 m²",
+  //   areaConstruida: "- m²",
+  //   titulo:
+  //     "Aluguel de ponto comercial na rua João Mota (Em frente a Caixa Econômica)",
+  //   descricao:
+  //     "01 Sala comercial com 01 banheiro (25m²), localizado em área central de altíssima movimentação, 1º andar, fachada.",
+  // },
   // {
   //   fotos: importAll(
   //     require.context("../assets/images/L074", true, /\.(png|jpe?g|svg)$/),
@@ -2501,32 +2525,32 @@ const imoveisDisp = [
   //   descricao:
   //     "Sala, copa, cozinha/área de serviço, 02 quartos, 01 banheiro social, garagem para 01 carro, prédio com 4 (quatro) apartamentos; existe área comum, permite animais de pequeno porte; aguardando ligação de água e energia separados; pegar as contas de água e energia para transferência, IPTU ao Locador, chaves pendentes assim como motor do portão eletrônico, taxa de condomínio a combinar.",
   // },
-  {
-    fotos: importAll(
-      require.context(
-        "../assets/images/L127_1",
-        true,
-        /\.(png|jpe?g|svg|jfif)$/,
-      ),
-    ),
-    fotoCapa: ffL127_1,
-    cod: "L127_1",
-    contrato: contractType[contractTypeParamKey.rent],
-    tipoImovel: propertyType.commercial_property,
-    ruaNum: "-",
-    bairro: "Viúva",
-    cidade: city.barao_cocais,
-    Estado: "Minas Gerais",
-    quartos: 3,
-    banheiros: 1,
-    vagas: 1,
-    valor: "R$ 4.000,00",
-    areaTotal: "- m²",
-    areaConstruida: "- m²",
-    titulo: "Aluga-se ponto comercial no bairro Viúva em Barão de Cocais",
-    descricao:
-      "Local onde funciona a clinica menino jesus, próximo da APAE e ao Hospital. Recepção com balcão e sala de espera. 3 salas de atendimento com 1 banheiro em cada. 2 banheiros sociais. Cozinha e área de serviço. Jardim. Ideal para clínica médica, odontológica ou escritório.",
-  },
+  // {
+  //   fotos: importAll(
+  //     require.context(
+  //       "../assets/images/L127_1",
+  //       true,
+  //       /\.(png|jpe?g|svg|jfif)$/,
+  //     ),
+  //   ),
+  //   fotoCapa: ffL127_1,
+  //   cod: "L127_1",
+  //   contrato: contractType[contractTypeParamKey.rent],
+  //   tipoImovel: propertyType.commercial_property,
+  //   ruaNum: "-",
+  //   bairro: "Viúva",
+  //   cidade: city.barao_cocais,
+  //   Estado: "Minas Gerais",
+  //   quartos: 3,
+  //   banheiros: 1,
+  //   vagas: 1,
+  //   valor: "R$ 4.000,00",
+  //   areaTotal: "- m²",
+  //   areaConstruida: "- m²",
+  //   titulo: "Aluga-se ponto comercial no bairro Viúva em Barão de Cocais",
+  //   descricao:
+  //     "Local onde funciona a clinica menino jesus, próximo da APAE e ao Hospital. Recepção com balcão e sala de espera. 3 salas de atendimento com 1 banheiro em cada. 2 banheiros sociais. Cozinha e área de serviço. Jardim. Ideal para clínica médica, odontológica ou escritório.",
+  // },
   {
     fotos: importAll(
       require.context(
@@ -2796,6 +2820,28 @@ const imoveisDisp = [
     titulo: "Aluga-se casa no bairro Tenente Carlos",
     descricao:
       "Imóvel composto por 03 quartos, 01 banheiro, 01 sala, copa, cozinha, área de serviço coberta, quintal e garagem para 02 carros com portão manual.",
+  },
+      {
+    fotos: importAll(
+      require.context("../assets/images/L140", true, /\.(png|jpe?g|svg|jfif)$/),
+    ),
+    fotoCapa: ffL140,
+    cod: "L140",
+    contrato: contractType[contractTypeParamKey.rent],
+    tipoImovel: propertyType.house,
+    ruaNum: "Boa Raimundo Cândido de Ramos, 182",
+    bairro: "Santa Mônica",
+    cidade: city.santa_barbara,
+    Estado: "Minas Gerais",
+    quartos: 2,
+    banheiros: 1,
+    vagas: 1,
+    valor: "R$ 1.800,00",
+    areaTotal: "- m²",
+    areaConstruida: "- m²",
+    titulo: "Aluga-se casa geminada no bairro Santa Mônica",
+    descricao:
+      "Imóvel composto por copa, cozinha, 02 quartos, 01 banheiro social, área de serviço, varanda e 01 vaga de garagem com portão eletrônico, com IPTU incluso.",
   },
   //   {
   //   fotos: importAll(

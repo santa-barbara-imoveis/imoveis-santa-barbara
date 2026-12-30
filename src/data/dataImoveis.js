@@ -1437,7 +1437,7 @@ const imoveisDisp = [
     areaConstruida: "- m²",
     titulo: "Vende-se lote no bairro Vistas da Serra (Catas Altas/MG)",
     descricao:
-      "Viva em conexão com a natureza exuberante da região de Catas Altas e desfrute de um local diferenciado, que une bem-estar, tranquilidade e o estilo de vida cultural que somente a região pode oferecer. Trata-se do Lote 10 da Quadra 4, localizado na Rua 4, com área total de 481,85 m². O imóvel possui ótima topografia e vista privilegiada para a serra e para a Igreja Matriz, proporcionando um cenário único e encantador. Uma excelente oportunidade para construir sua residência ou investir em uma das regiões mais valorizadas da cidade. Valor de venda: R$ 190.000,00. Observação: imóvel já possui certidão de matrícula.",
+      "Viva em conexão com a natureza exuberante da região de Catas Altas e desfrute de um local diferenciado, que une bem-estar, tranquilidade e o estilo de vida cultural que somente a região pode oferecer. Trata-se do Lote 10 da Quadra 4, localizado na Rua 4, com área total de 481,85 m². O imóvel possui ótima topografia e vista privilegiada para a serra e para a Igreja Matriz, proporcionando um cenário único e encantador. Uma excelente oportunidade para construir sua residência ou investir em uma das regiões mais valorizadas da cidade. Valor de venda: R$ 160.000,00. Observação: imóvel já possui certidão de matrícula.",
   },
   {
     fotos: importAll(
